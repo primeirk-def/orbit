@@ -1,6 +1,6 @@
-Orbit
+# Orbit
 
-**Private, offline-first organizer for beauty professionals.**
+**Private, offline-first personal organizer for everyone.**
 
 All notes, tasks, calendar, reminders, voice notes, finances, loyalty cards and
 habits are stored locally on your phone. There is no account, no cloud sync and
@@ -15,7 +15,7 @@ The only optional network features are the weather forecast and the update check
 |---|---|---|
 | Notes, tasks, calendar, reminders | ✅ | ✅ |
 | Voice notes (recording & playback) | ✅ | ✅ |
-| **Offline speech-to-text for voice notes** | — | ✅ |
+| **Offline speech-to-text for voice notes** | — | ✅ (Russian model) |
 | Finances, loyalty cards, habits | ✅ | ✅ |
 | Board clips & attachments | ✅ | ✅ |
 | Business card, search, backup, themes | ✅ | ✅ |
@@ -23,11 +23,11 @@ The only optional network features are the weather forecast and the update check
 | Works without Google services | ✅ | ✅ |
 | App size | ~6 MB | ~90 MB |
 
-**Orbit Plus** adds offline speech recognition (Vosk, Russian model bundled) — voice
-notes are transcribed on the device, without internet and without Google services.
-That is the only functional difference; everything else is the same.
-
-The extra size of Plus comes from the bundled speech model.
+**Orbit Plus** adds offline speech recognition (Vosk). Currently the bundled model
+is **Russian** — voice notes in Russian are transcribed on the device, without
+internet and without Google services. English recognition requires the English
+Vosk model (not bundled yet). Everything else is the same as the free build; the
+extra size comes from the speech model.
 
 **Test builds** (`Orbit test`, `Orbit Plus test`) are beta-channel builds with the
 same features. Use them only if asked to test.
